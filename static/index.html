@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiggy Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">🛵 Swiggy Agent</div>
+    <div id="status" class="status connecting">Connecting...</div>
+  </header>
+
+  <main>
+    <!-- Left: Chat panel -->
+    <section class="chat-panel">
+      <div id="chat-messages" class="chat-messages"></div>
+      <div class="chat-input-row">
+        <input
+          id="user-input"
+          type="text"
+          placeholder="Ask me to find food, browse menus, manage your cart..."
+          autocomplete="off"
+        />
+        <button id="send-btn" onclick="sendMessage()" disabled>Send</button>
+      </div>
+    </section>
+
+    <!-- Right: Results panel -->
+    <section class="results-panel">
+      <div id="results-header" class="results-header">Results will appear here</div>
+      <div id="results-content" class="results-content"></div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
